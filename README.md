@@ -1,4 +1,4 @@
-# 🛒 Retail Sales Analytics System
+#  Retail Sales Analytics System
 
 An end-to-end Retail Sales Analytics & Business Intelligence System built using Python, SQL, Pandas, NumPy, Matplotlib, and Seaborn to analyze customer purchasing behavior, sales trends, revenue performance, customer segmentation, and business KPIs.
 
@@ -6,7 +6,7 @@ This project demonstrates a complete analytics workflow — from data cleaning a
 
 ---
 
-## 🚀 Project Overview
+##  Project Overview
 
 Retail businesses generate massive amounts of transaction data every day. Analyzing this data helps businesses:
 
@@ -20,16 +20,16 @@ This project performs retail sales analysis using Python and SQL to generate act
 
 ---
 
-## ✨ Features
+##  Features
 
-### 📊 Data Cleaning & Preparation
+###  Data Cleaning & Preparation
 * Missing value handling
 * Duplicate removal
 * Data type conversion
 * Outlier detection using Z-score
 * Feature engineering
 
-### 🧠 Business Intelligence Analytics
+###  Business Intelligence Analytics
 * Monthly sales trend analysis
 * Revenue distribution analysis
 * Top customer identification
@@ -38,14 +38,14 @@ This project performs retail sales analysis using Python and SQL to generate act
 * KPI dashboard
 * Sales trend projection
 
-### 🗄 SQL Database Integration
+###  SQL Database Integration
 * SQLite database setup
 * SQL DDL table creation
 * SQL aggregation queries
 * Customer analytics queries
 * Revenue analysis using SQL
 
-### 📈 Data Visualization
+###  Data Visualization
 * Line charts
 * Pie charts
 * Histograms
@@ -55,7 +55,7 @@ This project performs retail sales analysis using Python and SQL to generate act
 
 ---
 
-## 🏗 Project Architecture
+##  Project Architecture
 
 ```
 Raw Dataset
@@ -75,7 +75,7 @@ Visual Insights & Recommendations
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
@@ -88,7 +88,7 @@ Visual Insights & Recommendations
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 retail-sales-analytics-system/
@@ -123,7 +123,7 @@ retail-sales-analytics-system/
 
 ---
 
-## 📊 Key Analysis Performed
+##  Key Analysis Performed
 
 **1. Monthly Sales Analysis**  
 Analyzed monthly revenue trends to identify business growth patterns and seasonal sales fluctuations.
@@ -157,7 +157,7 @@ Executed SQL queries to identify:
 
 ---
 
-## 📌 Sample Insights
+##  Sample Insights
 
 * A small percentage of customers contributed significantly to total revenue.
 * Monthly sales trends showed fluctuations in purchasing behavior.
@@ -166,7 +166,7 @@ Executed SQL queries to identify:
 
 ---
 
-## 📸 Project Screenshots
+##  Project Screenshots
 
 ### Monthly Sales Analysis
 ![Monthly Sales Analysis](images/monthly_sales.png)
@@ -209,7 +209,7 @@ jupyter notebook
 
 ---
 
-## 📦 Requirements
+##  Requirements
 
 Install required libraries:
 ```text
@@ -224,7 +224,7 @@ sqlite3
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Machine Learning-based sales forecasting
 * Customer recommendation system
@@ -234,14 +234,14 @@ sqlite3
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Rishvin Reddy**  
 B.Tech CSE (Blockchain, IoT & Cybersecurity) — Woxsen University  
-🌐 Portfolio: https://rishvinreddy.github.io
+ Portfolio: https://rishvinreddy.github.io
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you found this project useful, consider giving it a star on GitHub!

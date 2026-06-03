@@ -1,7 +1,3 @@
-# PORTFOLIO UPGRADE
-
-Since you maintain a developer portfolio, add this project to showcase your Data Analytics and Full-Stack capability!
-
 **Project Title:**
 Retail Sales Analytics & Business Intelligence System
 
@@ -23,4 +19,3 @@ Retail Sales Analytics & Business Intelligence System
 - Revenue intelligence
 - Business recommendations
 
-*This becomes a strong Data Analytics + Full Stack + SQL proof project for your portfolio.*
